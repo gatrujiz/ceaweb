@@ -1,0 +1,36 @@
+El objetivo es lograr una interfaz moderna, profesional y con el "feeling" de cristal líquido (Glassmorphism), usando la paleta de colores institucional #F2F2F2 #03658C #397373 #3F8C61 #4EA65B
+
+
+1. Concepto Visual: "Glassmorphism" (Cristal Líquido)
+Para lograr este efecto en CEA Innovar, la clave no es solo el color, sino la transparencia y el desenfoque.
+Fondo: Usa el color #F2F2F2 (gris muy claro) como base general.
+
+Contenedores (Tarjetas): En lugar de colores sólidos, usa el blanco con transparencia (rgba(255, 255, 255, 0.4)).
+
+Efecto CSS clave: backdrop-filter: blur(10px);. Esto hace que lo que esté detrás de la tarjeta se vea borroso, simulando un cristal esmerilado.
+
+Bordes: Un borde muy fino (1px) en color blanco semi-transparente ayuda a definir el límite del "cristal".
+
+2. Estilo de Cursos
+La sección de cursos destaca por ser limpia y funcional. 
+
+Diseño de Cuadrícula (Grid): Organiza los cursos (A2, B1, C1, etc. en tarjetas con bordes redondeados (border-radius: 15px).
+
+Iconografía: Usa iconos minimalistas en el color principal #03658C (Azul profundo).
+
+Botones de Acción: Los botones "Inscribirse" o "Ver más" deben usar el verde #4EA65B con un ligero degradado hacia el #3F8C61 para denotar acción y seguridad.
+
+Para la informacion de requisitos o adiciona
+
+Espaciado (Padding): Mucho espacio en blanco para que el texto "respire".
+
+Tipografía: Usa una fuente Sans Serif (como Montserrat o Inter). Los títulos deben ir en #03658C para autoridad.
+
+Acentos de Color: Usa líneas decorativas delgadas o viñetas en color #397373 (verde azulado) para separar conceptos.
+
+4. Sección "Herramientas para nuevos conductores"
+Aquí el diseño debe ser más interactivo o visualmente informativo.
+
+Efectos Hover: Cuando el usuario pase el ratón sobre una herramienta, la tarjeta de "cristal" debe resaltar un poco más (subir su opacidad o tener una sombra suave #00000015).
+
+Uso de Paleta: Los fondos de estas pequeñas herramientas pueden alternar suavemente entre los tonos verdes de tu paleta (#3F8C61 y #4EA65B) con opacidades bajas.

@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEA Innovar</title>
+    <link rel="icon" type="image/png" href="Images/logo_web_head.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="#inicio" class="logo-enlace" aria-label="Ir al inicio - CEA Innovar">
+            <img src="Images/logo_cea.png" alt="CEA Innovar" class="logo-img">
+        </a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-list">
+            <span class="nav-toggle-icon"></span>
+        </button>
+        <nav class="main-nav" id="main-nav">
+            <ul class="nav-list" id="nav-list">
+                <li><a href="#servicios">Cursos</a></li>
+                <li><a href="#inscripciones">Inscripciones</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#herramientas">Herramientas</a></li>
+                <li><a href="#proposito">Propósito</a></li>
+                <li><a href="#faq">FAQ's</a></li>
+            </ul>
+        </nav>
+        <a href="https://api.whatsapp.com/send?phone=573223364007" class="header-whatsapp" aria-label="Contactar por WhatsApp" target="_blank" rel="noopener noreferrer">
+            <img src="Images/logo_whatsapp.png" alt="" class="header-whatsapp-img">
+        </a>
+        <div class="header-whatsapp-label" id="header-whatsapp-label">¡Contáctanos!</div>
+    </header>
+
+
+    <main class="site-main">
+        <section id="inicio" class="section section-inicio">
+            <div class="hero-contenedor">
+                <div class="hero-imagen-vehiculos" aria-label="Espacio para fotografía de un vehículo">
+                    <div class="hero-vehiculo hero-vehiculo-auto">
+                        <img src="Images/Carro_home.png" alt="Vehículo de práctica CEA Innovar" class="hero-vehiculo-imagen">
+                    </div>
+                </div>
+                <div class="hero-contenido">
+                    <h1 class="titulo-principal">¡Conduce seguro,<br>aprende junto a INNOVAR!</h1>
+                    <h2 class="subtitulo-principal">Formamos conductores con responsabilidad y conciencia vial.</h2>
+                    <h2></h2>
+                    <p class="texto-destacado">
+                        Nuestro enfoque integral combina la técnica,<br>el respeto por las normas y el compromiso con la vida.
+                    </p>
+                    <div class="hero-botones">
+                        <a href="https://api.whatsapp.com/send?phone=573223364007" class="boton-primario boton-primario-whatsapp" target="_blank" rel="noopener noreferrer">
+                            <span class="boton-texto">Inicia tu inscripción</span>
+                            <span class="whatsapp-badge" aria-hidden="true"><img src="Images/logo_whatsapp.png" alt="" class="whatsapp-badge-img"></span>
+                        </a>
+                        <a href="https://www.runt.gov.co/directorio-de-actores" class="boton-secundario" target="_blank" rel="noopener noreferrer">
+                            <span class="boton-texto">Verifica nuestra legalidad</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="section section-cursos">
+            <div class="section-encabezado">
+                <h2 class="section-titulo">¡Elige tu curso y empieza hoy!</h2>
+                <p class="section-descripcion">
+                    Ofrecemos formación teórica y práctica bajo los más altos estándares de calidad en las siguientes licencias:
+                </p>
+            </div>
+            <div class="galeria-cursos-wrapper">
+                <button type="button" class="galeria-cursos-flecha galeria-cursos-prev" aria-label="Ver cursos anteriores">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <div class="galeria-cursos" aria-live="polite">
+                    <div class="rejilla-cursos">
+                    <article class="tarjeta-curso">
+                        <div class="tarjeta-curso-cuadro">
+                            <div class="tarjeta-curso-circulo"><img src="Images/moto_image.png" alt="Motocicleta"></div>
+                            <h3 class="tarjeta-titulo">Licencia A2</h3>
+                            <p class="tarjeta-precio">$1.270.000</p>
+                            <p class="tarjeta-inicio">Inicia con solo $400.000</p>
+                        </div>
+                        <p class="tarjeta-texto">Motocicletas y mototriciclos con énfasis en maniobrabilidad en la vía.</p>
+                        <ul class="tarjeta-lista">
+                            <li>28h Teóricas + 15h Prácticas</li>
+                            <li>Exámenes médicos incluidos</li>
+                        </ul>
+                        <a href="https://api.whatsapp.com/send?phone=573223364007" class="boton-primario" target="_blank" rel="noopener noreferrer">Inscribirme en A2</a>
+                    </article>
+                    <article class="tarjeta-curso">
+                        <div class="tarjeta-curso-cuadro">
+                            <div class="tarjeta-curso-circulo"><img src="Images/carro_image.png" alt="Automóvil"></div>
+                            <h3 class="tarjeta-titulo">Licencia B1</h3>
+                            <p class="tarjeta-precio">$1.530.000</p>
+                            <p class="tarjeta-inicio">Inicia con solo $500.000</p>
+                        </div>
+                        <p class="tarjeta-texto">Automóviles, motocarros, camperos, camionetas y microbuses particulares.</p>
+                        <ul class="tarjeta-lista">
+                            <li>30h Teóricas + 20h Prácticas</li>
+                            <li>Exámenes médicos incluidos</li>
+                        </ul>
+                        <a href="https://api.whatsapp.com/send?phone=573223364007" class="boton-primario" target="_blank" rel="noopener noreferrer">Inscribirme en B1</a>
+                    </article>
+                    <article class="tarjeta-curso">
+                        <div class="tarjeta-curso-cuadro">
+                            <div class="tarjeta-curso-circulo"><img src="Images/bus_image.png" alt="Servicio público"></div>
+                            <h3 class="tarjeta-titulo">Licencia C1</h3>
+                            <p class="tarjeta-precio">$1.930.000</p>
+                            <p class="tarjeta-inicio">Inicia con solo $800.000</p>
+                        </div>
+                        <p class="tarjeta-texto">Automóviles, camionetas y microbuses de servicio público y privado.</p>
+                        <ul class="tarjeta-lista">
+                            <li>35h Teóricas + 30h Prácticas</li>
+                            <li>Exámenes médicos incluidos</li>
+                        </ul>
+                        <a href="https://api.whatsapp.com/send?phone=573223364007" class="boton-primario" target="_blank" rel="noopener noreferrer">Inscribirme en C1</a>
+                    </article>
+                    <article class="tarjeta-curso">
+                        <div class="tarjeta-curso-cuadro">
+                            <div class="tarjeta-curso-circulo"><img src="Images/woman_image.png" alt="Curso especializado en mujeres"></div>
+                            <h3 class="tarjeta-titulo">Curso especializado en mujeres</h3>
+                            <p class="tarjeta-precio">Desde $1.270.000</p>
+                            <p class="tarjeta-inicio">Inicia hoy desde $400.000</p>
+                        </div>
+                        <p class="tarjeta-texto">Aprende lo necesario para moverte en la vía con nuestras instructoras, en CEA Innovar pensamos en ti.</p>
+                        <ul class="tarjeta-lista">
+                            <li>Formación teórica y práctica.</li>
+                            <li>Exámenes médicos incluidos</li>
+                        </ul>
+                        <a href="https://api.whatsapp.com/send?phone=573223364007" class="boton-primario" target="_blank" rel="noopener noreferrer">Inscribirme</a>
+                    </article>
+                    <article class="tarjeta-curso tarjeta-combo">
+                        <div class="tarjeta-curso-cuadro">
+                            <div class="tarjeta-curso-circulo"><img src="Images/combo_image.png" alt="Combo B1 - A2"></div>
+                            <h3 class="tarjeta-titulo">Combo B1 - A2</h3>
+                            <p class="tarjeta-precio">$2'480.000</p>
+                            <p class="tarjeta-inicio">Inicia con solo $1.099.000</p>
+                        </div>
+                        <p class="tarjeta-texto">Conduce motocicletas de bajo y alto cilindraje, automóviles y microbuses particulares.</p>
+                        <ul class="tarjeta-lista">
+                            <li>46h Teóricas + 58h Prácticas</li>
+                            <li>Exámenes médicos incluidos</li>
+                        </ul>
+                        <a href="https://api.whatsapp.com/send?phone=573223364007" class="boton-primario" target="_blank" rel="noopener noreferrer">Inscribirme en el combo</a>
+                    </article>
+                    </div>
+                </div>
+                <button type="button" class="galeria-cursos-flecha galeria-cursos-next" aria-label="Ver más cursos">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+
+            <!-- Línea de tiempo: carrera hacia la licencia (6 pasos + meta) -->
+            <div class="timeline-certificacion" id="timeline-licencia">
+                <h3 class="timeline-titulo">Sigue estos pasos y obtén tu licencia sin enredos</h3>
+                <div class="timeline-tarjeta">
+                    <!-- Pista de progreso: línea base, línea que se ilumina y icono de coche -->
+                    <div class="timeline-pista" aria-hidden="true">
+                        <div class="timeline-pista-fondo"></div>
+                        <div class="timeline-pista-progreso" id="timeline-progreso"></div>
+                        <div class="timeline-pista-coche" id="timeline-coche" aria-hidden="true">🚗</div>
+                    </div>
+                    <div class="timeline-linea" role="list">
+                        <div class="timeline-paso" role="listitem">
+                            <span class="timeline-nodo">1</span>
+                            <p class="timeline-texto">Inscripción en el RUNT: realiza el registro y paga $19.000 en la Ventanilla Única de Servicios.</p>
+                        </div>
+                        <div class="timeline-paso" role="listitem">
+                            <span class="timeline-nodo">2</span>
+                            <p class="timeline-texto">Inscripción en CEA Innovar: regístrate en el centro de enseñanza y realiza el pago del curso para iniciar tu proceso.</p>
+                        </div>
+                        <div class="timeline-paso" role="listitem">
+                            <span class="timeline-nodo">3</span>
+                            <p class="timeline-texto">Entrega de documentos y examen médico: presenta los documentos requeridos y agenda tu examen médico en un CRC.</p>
+                        </div>
+                        <div class="timeline-paso" role="listitem">
+                            <span class="timeline-nodo">4</span>
+                            <p class="timeline-texto">Formación teórica: asiste a las clases teóricas y presenta el examen teórico.</p>
+                        </div>
+                        <div class="timeline-paso" role="listitem">
+                            <span class="timeline-nodo">5</span>
+                            <p class="timeline-texto">Formación práctica y certificación: realiza las clases prácticas de conducción y obtén la certificación del curso.</p>
+                        </div>
+                        <div class="timeline-paso" role="listitem">
+                            <span class="timeline-nodo">6</span>
+                            <p class="timeline-texto">Expedición de la licencia: agenda tu cita en la Ventanilla Única de Servicios, paga el trámite y recibe tu licencia para empezar a conducir. 🚗</p>
+                        </div>
+                        <div class="timeline-meta" aria-label="Meta">
+                            <span class="timeline-meta-bandera" aria-hidden="true">🏁</span>
+                            <span class="timeline-meta-texto">¡META!</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-importante" id="timeline-aviso">
+                    <span class="timeline-importante-icono" aria-hidden="true">⏱️</span>
+                    <p><strong>Importante:</strong> tienes <span class="timeline-importante-dias">90</span> días para completar todo el proceso.</p>
+                </div>
+            </div>
+
+            <div class="aprende-wrapper-nosotros">
+                <div class="nosotros-porque">
+                    <h3 class="nosotros-porque-titulo">Lo que aprenderás en CEA INNOVAR</h3>
+                    <p class="nosotros-porque-descripcion">
+                        Formación integral en normas, mecánica, seguridad vial y práctica real para que conduzcas con responsabilidad.
+                    </p>
+                    <div class="nosotros-porque-columnas nosotros-porque-columnas--aprende">
+                        <div class="nosotros-col">
+                            <span class="nosotros-col-icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            </span>
+                            <h4 class="nosotros-col-titulo">Formación teórica</h4>
+                            <ul class="nosotros-col-lista">
+                                <li><span class="nosotros-check" aria-hidden="true">✓</span> Normas de tránsito, señales y legislación vigente.</li>
+                            </ul>
+                        </div>
+                        <div class="nosotros-col">
+                            <span class="nosotros-col-icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            </span>
+                            <h4 class="nosotros-col-titulo">Mecánica básica</h4>
+                            <ul class="nosotros-col-lista">
+                                <li><span class="nosotros-check" aria-hidden="true">✓</span> Sistemas de dirección, frenos, inyección, refrigeración y suspensión.</li>
+                            </ul>
+                        </div>
+                        <div class="nosotros-col">
+                            <span class="nosotros-col-icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22L4 8h16L12 22z"/><path d="M12 22V8"/><path d="M8 8h8"/></svg>
+                            </span>
+                            <h4 class="nosotros-col-titulo">Seguridad vial</h4>
+                            <ul class="nosotros-col-lista">
+                                <li><span class="nosotros-check" aria-hidden="true">✓</span> Comportamiento humano, prevención de accidentes y ética ciudadana.</li>
+                            </ul>
+                        </div>
+                        <div class="nosotros-col">
+                            <span class="nosotros-col-icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.64 5.64l1.42 1.42M16.94 16.94l1.42 1.42M5.64 18.36l1.42-1.42M16.94 7.06l1.42-1.42"/></svg>
+                            </span>
+                            <h4 class="nosotros-col-titulo">Práctica al volante</h4>
+                            <ul class="nosotros-col-lista">
+                                <li><span class="nosotros-check" aria-hidden="true">✓</span> Destrezas en escenarios reales con vehículos seguros.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="inscripciones" class="section section-inscripciones">
+            <div class="section-encabezado section-inscripciones-encabezado">
+                <h3 class="aprende-titulo">¡Inscríbete hoy mismo y empieza a conducir!</h3>
+                <p class="aprende-intro">Da el siguiente paso para convertirte en un conductor responsable y seguro.</p>
+            </div>
+            <div class="rejilla-inscripciones">
+                <div class="tarjeta-inscripcion">
+                    <h3 class="section-subtitulo">Requisitos para Matrícula</h3>
+                    <ul class="lista-simple lista-requisitos-animada" id="lista-requisitos" role="list">
+                        <li class="requisito-item"><span class="requisito-check" aria-hidden="true"></span><span class="requisito-texto">Fotocopia del documento de identidad.</span></li>
+                        <li class="requisito-item"><span class="requisito-check" aria-hidden="true"></span><span class="requisito-texto">Dos fotos 3x4 fondo azul.</span></li>
+                        <li class="requisito-item"><span class="requisito-check" aria-hidden="true"></span><span class="requisito-texto">Estar inscrito en RUNT (te ayudamos con la cita).</span></li>
+                        <li class="requisito-item"><span class="requisito-check" aria-hidden="true"></span><span class="requisito-texto">Si eres menor de 16 años, autorización de un tutor legal.</span></li>
+                    </ul>
+                    <a href="https://api.whatsapp.com/send?phone=573223364007" class="boton-primario boton-asesor" target="_blank" rel="noopener noreferrer">
+                        <span class="boton-asesor-icono" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </span>
+                        <span class="boton-texto">Hablar con un asesor</span>
+                    </a>
+                </div>
+                <div class="tarjeta-inscripcion">
+                    <h3 class="section-subtitulo">Contáctanos</h3>
+                    <ul class="lista-simple lista-contacto-animada" id="lista-contacto" role="list">
+                        <li class="contacto-item"><span class="contacto-check" aria-hidden="true"></span><span class="contacto-texto"><strong>Dirección:</strong> Calle 5 #86C - 23</span></li>
+                        <li class="contacto-item"><span class="contacto-check" aria-hidden="true"></span><span class="contacto-texto"><strong>Barrio:</strong> Tayrona, Localidad Kennedy, Bogotá D.C.</span></li>
+                        <li class="contacto-item"><span class="contacto-check" aria-hidden="true"></span><span class="contacto-texto"><strong>Teléfono:</strong> 312 485 1088</span></li>
+                        <li class="contacto-item"><span class="contacto-check" aria-hidden="true"></span><span class="contacto-texto"><strong>Correo electrónico:</strong> bachilleratovirtualinnovar@gmail.com</span></li>
+                    </ul>
+                    <a href="https://www.google.com/maps/place/Colegio+bilingue+Vida+y+Saber/data=!4m2!3m1!1s0x0:0xe2ac767bea82331e?sa=X&ved=1t:2428&ictx=111" target="_blank" rel="noopener noreferrer" class="boton-secundario contacto-maps">
+                        <span class="contacto-maps-icono" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </span>
+                        Ver ubicación
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="section section-nosotros">
+            <div class="nosotros-porque">
+                <h3 class="nosotros-porque-titulo">¿Por qué elegir a CEA INNOVAR?</h3>
+                <p class="nosotros-porque-descripcion">
+                    Formamos conductores con responsabilidad y conciencia vial a través de metodología de calidad, instructores certificados y un compromiso integral con la seguridad y el medio ambiente.
+                </p>
+                <div class="nosotros-porque-columnas">
+                    <div class="nosotros-col">
+                        <span class="nosotros-col-icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        </span>
+                        <h4 class="nosotros-col-titulo">Formación</h4>
+                        <ul class="nosotros-col-lista">
+                            <li><span class="nosotros-check" aria-hidden="true">✓</span> Metodología constructivista: El estudiante participa activamente y fortalece habilidades reales de conducción segura.</li>
+                            <li><span class="nosotros-check" aria-hidden="true">✓</span> Formación integral: Aprendizaje que incluye seguridad vial, mecánica básica y prevención de riesgos.</li>
+                        </ul>
+                    </div>
+                    <div class="nosotros-col">
+                        <span class="nosotros-col-icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </span>
+                        <h4 class="nosotros-col-titulo">Experiencia</h4>
+                        <ul class="nosotros-col-lista">
+                            <li><span class="nosotros-check" aria-hidden="true">✓</span> Instructores certificados: Profesionales capacitados con experiencia en formación y seguridad vial.</li>
+                            <li><span class="nosotros-check" aria-hidden="true">✓</span> Acompañamiento permanente: Orientación constante durante todo el proceso de aprendizaje.</li>
+                        </ul>
+                    </div>
+                    <div class="nosotros-col">
+                        <span class="nosotros-col-icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                        </span>
+                        <h4 class="nosotros-col-titulo">Ventajas</h4>
+                        <ul class="nosotros-col-lista">
+                            <li><span class="nosotros-check" aria-hidden="true">✓</span> Ubicación estratégica: Sede en la localidad de Kennedy con fácil acceso para los estudiantes.</li>
+                            <li><span class="nosotros-check" aria-hidden="true">✓</span> Compromiso ambiental: Enseñanza de conducción eficiente y responsable con el entorno.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="herramientas" class="section section-herramientas">
+            <div class="section-encabezado">
+                <h2 class="section-titulo">Herramientas para tu formación</h2>
+                <p class="section-descripcion">
+                    Complementa tu proceso de aprendizaje con recursos pensados para fortalecer tu seguridad en la vía. No necesitas inscribirte para empezar a practicar.
+                </p>
+            </div>
+            <div class="galeria-herramientas-wrapper">
+                <button type="button" class="galeria-herramientas-flecha galeria-herramientas-prev" aria-label="Ver herramienta anterior">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <div class="galeria-herramientas" aria-label="Galería de herramientas" tabindex="0">
+                    <div class="rejilla-herramientas">
+                <article class="tarjeta-herramienta" data-herramienta="iniciar-prueba">
+                    <h3 class="tarjeta-titulo">Mide tus conocimientos</h3>
+                    <p class="tarjeta-texto">
+                        Practica preguntas similares a las del examen oficial de tránsito.
+                    </p>
+                    <button type="button" class="boton-primario btn-iniciar-examen" id="btn-iniciar-examen" aria-label="Abrir simulador de examen teórico">
+                        <span class="btn-iniciar-icono" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                        </span>
+                        <span class="boton-texto">Iniciar prueba</span>
+                    </button>
+                </article>
+                <article class="tarjeta-herramienta tarjeta-guias" data-herramienta="consultar-material">
+                    <h3 class="tarjeta-titulo">Guías descargables</h3>
+                    <p class="tarjeta-texto">
+                        Material de apoyo sobre normas, señales y seguridad vial.
+                    </p>
+                    <button type="button" class="boton-consultar-material" id="btn-consultar-material" aria-label="Consultar material descargable">
+                        <span class="btn-consultar-icono" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        </span>
+                        <span class="boton-texto">Consultar material</span>
+                    </button>
+                </article>
+                <article class="tarjeta-herramienta" data-herramienta="hablar-asesor">
+                    <h3 class="tarjeta-titulo">Acompañamiento personalizado</h3>
+                    <p class="tarjeta-texto">
+                        Seguimiento del proceso de cada estudiante durante la formación.
+                    </p>
+                    <a href="https://api.whatsapp.com/send?phone=573223364007" class="boton-primario boton-asesor" target="_blank" rel="noopener noreferrer">
+                        <span class="boton-asesor-icono" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </span>
+                        <span class="boton-texto">Hablar con un asesor</span>
+                    </a>
+                </article>
+                    </div>
+                </div>
+                <button type="button" class="galeria-herramientas-flecha galeria-herramientas-next" aria-label="Ver siguiente herramienta">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="section section-mision-vision" id="proposito">
+            <div class="proposito-wrapper-nosotros">
+                <div class="nosotros-porque">
+                    <h3 class="nosotros-porque-titulo">∞ El propósito que guía nuestro camino ∞</h3>
+                    <p class="nosotros-porque-descripcion">
+                        Conoce los principios que orientan nuestro compromiso con la formación de conductores responsables: educación de calidad y una movilidad más consciente y segura para todos.
+                    </p>
+                    <div class="nosotros-porque-columnas nosotros-porque-columnas--proposito">
+                        <div class="nosotros-col">
+                            <span class="nosotros-col-icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                            </span>
+                            <h4 class="nosotros-col-titulo">Nuestra Misión</h4>
+                            <p class="nosotros-col-texto">Formar conductores integrales y competentes mediante procesos de calidad, contribuyendo a la disminución de la accidentalidad y promoviendo una cultura de movilidad segura en Bogotá.</p>
+                        </div>
+                        <div class="nosotros-col">
+                            <span class="nosotros-col-icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </span>
+                            <h4 class="nosotros-col-titulo">Nuestra Visión</h4>
+                            <p class="nosotros-col-texto">Para el año 2030, ser el Centro de Enseñanza Automovilística líder y referente en la región, reconocido por la excelencia académica de nuestros egresados y nuestra responsabilidad social.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section section-faq">
+            <div class="section-encabezado">
+                <h2 class="section-titulo">Preguntas frecuentes</h2>
+                <p class="section-descripcion">
+                    Resolvemos las dudas más comunes sobre nuestros cursos, requisitos y la normativa que nos regula.
+                </p>
+            </div>
+
+            <div class="faq-lista" aria-label="Preguntas frecuentes de CEA Innovar">
+                <div class="faq-col">
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿Qué categorías de licencia puedo obtener en CEA Innovar?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            En CEA Innovar ofrecemos formación en las categorías <strong>A2 (moto)</strong>,
+                            <strong>B1 (carro particular)</strong> y <strong>C1 (servicio público)</strong>,
+                            cumpliendo con todos los requisitos exigidos por la normativa nacional.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿Qué incluye el valor del curso?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>El valor del curso incluye:</p>
+                        <ul class="lista-simple">
+                            <li>Clases <strong>teóricas</strong>.</li>
+                            <li>Clases <strong>prácticas</strong>.</li>
+                            <li><strong>Exámenes médicos</strong>.</li>
+                        </ul>
+                        <p>
+                            No incluye el <strong>pago del trámite de expedición de la licencia ante el RUNT</strong>,
+                            el cual debe realizarlo el estudiante directamente en la ventanilla de servicios.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿Qué es el RUNT?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            El <strong>RUNT (Registro Único Nacional de Tránsito)</strong> es la base de datos
+                            del Ministerio de Transporte donde se registran los conductores, vehículos, licencias,
+                            infracciones y todos los trámites relacionados con tránsito en Colombia.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿Qué es el sistema de control y vigilancia (SICOV)?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            Es una plataforma implementada por el <strong>Ministerio de Transporte</strong>
+                            que permite verificar la asistencia a las clases teóricas y prácticas mediante
+                            <strong>validación biométrica</strong> (huella dactilar) y
+                            <strong>reconocimiento facial</strong> durante las prácticas.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿Qué sucede si no termino el curso dentro del tiempo establecido?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            Los cursos deben completarse dentro de <strong>90 días (3 meses)</strong>.
+                            Si este plazo vence, el contrato <strong>se dará por terminado</strong>,
+                            según lo establecido en el <strong>Decreto 1500 de 2009</strong>.
+                        </p>
+                    </div>
+                </article>
+                </div>
+
+                <div class="faq-col">
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿CEA Innovar puede extender la duración del curso?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            No. Los tiempos del curso están regulados por el <strong>Decreto 1500 de 2009</strong>
+                            y por el sistema <strong>SICOV</strong>, por lo que no es posible otorgar prórrogas
+                            fuera de lo establecido por la ley.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿Se puede pausar el curso por incapacidad médica u otros motivos?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            No. El sistema regulatorio no contempla pausas ni extensiones del curso,
+                            por lo que debe completarse dentro del <strong>plazo legal de 90 días</strong>.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿CEA Innovar tiene control sobre el RUNT o SICOV?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            No. CEA Innovar es un <strong>centro de enseñanza autorizado</strong>,
+                            pero <strong>no administra ni controla</strong> las plataformas del gobierno
+                            como <strong>RUNT o SICOV</strong>.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿Puedo cancelar mi contrato y solicitar devolución del dinero?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            Sí es posible cancelar el contrato. Sin embargo, se aplicará una
+                            <strong>penalidad administrativa sobre el valor total</strong>,
+                            de acuerdo con lo estipulado en el documento firmado al momento de la matrícula.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item-encabezado" type="button" aria-expanded="false">
+                        <span class="faq-item-pregunta">¿Qué normativa regula los cursos de conducción en CEA Innovar?</span>
+                        <span class="faq-item-icon" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-item-cuerpo" hidden>
+                        <p>
+                            Nuestra operación está regulada por el <strong>Decreto 1500 de 2009</strong>
+                            y por el <strong>Sistema de Control y Vigilancia (SICOV)</strong>
+                            del Ministerio de Transporte.
+                        </p>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-contenido">
+            <p class="footer-eslogan">∞ Te ayudamos a construir un futuro en el que puedas brillar ∞</p>
+            <div class="footer-rejilla">
+                <div class="footer-marca">
+                    <div class="footer-logo">
+                        <img src="Images/logo_cea.png" alt="CEA Innovar">
+                        <div class="footer-marca-texto">
+                            <h3>CEA Innovar</h3>
+                            <p class="footer-marca-subtitulo">Centro de Enseñanza Automovilística</p>
+                            <p class="footer-marca-miembros">Miembros del <a href="https://grupoeducativoinnovar.com/" target="_blank"><strong>Grupo Educativo Empresarial Innovar</strong></a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="footer-social-enlaces">
+                        <a href="https://www.facebook.com/LiceoAndresDiazVeneroDeLeiva/" target="_blank" title="Facebook" class="footer-social-btn"><img src="Images/face.png" alt="" class="footer-social-btn-icon" aria-hidden="true"></a>
+                        <a href="https://www.tiktok.com/@grupoeducativoinnovar" target="_blank" title="TikTok" class="footer-social-btn"><img src="Images/tiktok.png" alt="" class="footer-social-btn-icon" aria-hidden="true"></a>
+                        <a href="https://www.instagram.com/liceoandresdiazvenerodeleiva/" target="_blank" title="Instagram" class="footer-social-btn"><img src="Images/insta.png" alt="" class="footer-social-btn-icon" aria-hidden="true"></a>
+                        <a href="https://www.youtube.com/@InnovarPodcast" target="_blank" title="YouTube" class="footer-social-btn"><img src="Images/youtube.png" alt="" class="footer-social-btn-icon" aria-hidden="true"></a>
+                    </div>
+                </div>
+                <div class="footer-contacto">
+                    <h4>Contáctanos</h4>
+                    <div class="footer-contacto-botones">
+                        <a href="http://linkedin.com/company/colegio-alejandro-magno" target="_blank" class="footer-contacto-btn"><img src="Images/linkedin.png" alt="" class="footer-contacto-btn-icon" aria-hidden="true">LinkedIn</a>
+                        <a href="https://api.whatsapp.com/send?phone=573223364007" target="_blank" rel="noopener noreferrer" class="footer-contacto-btn"><img src="Images/logo_whatsapp.png" alt="" class="footer-contacto-btn-icon" aria-hidden="true">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer-copy"><span id="footer-year"></span> – 💚 Hecho con Propósito 💚</p>
+        </div>
+    </footer>
+
+    <!-- Popup modal: examen teórico interactivo -->
+    <div class="examen-modal-overlay" id="examen-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="examen-modal-titulo">
+        <div class="examen-modal-ventana">
+            <div class="examen-modal-contenido">
+                <!-- Barra de progreso -->
+                <div class="examen-progreso-wrap">
+                    <div class="examen-progreso-texto" id="examen-progreso-texto">1 / 20</div>
+                    <div class="examen-progreso-barra">
+                        <div class="examen-progreso-fill" id="examen-progreso-fill"></div>
+                    </div>
+                </div>
+                <!-- Pantalla de pregunta -->
+                <div class="examen-pantalla examen-pantalla-pregunta" id="examen-pantalla-pregunta">
+                    <h2 class="examen-modal-titulo" id="examen-modal-titulo">Examen teórico</h2>
+                    <p class="examen-pregunta-texto" id="examen-pregunta-texto"></p>
+                    <div class="examen-opciones" id="examen-opciones" role="radiogroup" aria-label="Opciones de respuesta"></div>
+                    <button type="button" class="examen-btn-siguiente" id="examen-btn-siguiente" disabled>Siguiente</button>
+                </div>
+                <!-- Pantalla de resultado -->
+                <div class="examen-pantalla examen-pantalla-resultado hidden" id="examen-pantalla-resultado">
+                    <h2 class="examen-resultado-titulo" id="examen-resultado-titulo"></h2>
+                    <p class="examen-resultado-puntaje" id="examen-resultado-puntaje"></p>
+                    <button type="button" class="examen-btn-reintentar" id="examen-btn-reintentar">Reintentar examen</button>
+                    <button type="button" class="examen-btn-cerrar" id="examen-btn-cerrar">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup: Consultar material (Guías descargables) -->
+    <div class="guias-modal-overlay" id="guias-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="guias-modal-titulo">
+        <div class="guias-modal-ventana">
+            <p class="guias-modal-mensaje" id="guias-modal-titulo">Consulta próximamente nuevos materiales.</p>
+            <ul class="guias-modal-lista">
+                <li>Normas de tránsito</li>
+                <li>Señales y semáforos</li>
+                <li>Seguridad vial y prevención</li>
+                <li>Mecánica básica del vehículo</li>
+            </ul>
+            <button type="button" class="guias-modal-cerrar" id="guias-modal-cerrar">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="examen-teorico.js"></script>
+</body>
+</html>
